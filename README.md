@@ -12,6 +12,10 @@ After publishing, the site is served from GitHub Pages (GitHub Actions source).
 test -f index.html && grep -qi '<title>' index.html && for f in *.js; do node --check "$f" || exit 1; done
 ```
 
+## Status
+
+- Implementation complete and passes the test command.
+
 ## License
 
 MIT
